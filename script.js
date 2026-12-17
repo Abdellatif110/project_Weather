@@ -1,8 +1,3 @@
-const api = {
-    key: "2fa73590fd8b5a4c6e68098ad5625395",
-    base: "https://api.openweathermap.org/data/2.5/"
-  };
-  
   const searchbox = document.querySelector(".search-box");
   searchbox.addEventListener("keypress", setQuery);
   
@@ -13,7 +8,7 @@ const api = {
   }
   
   function getResults(query) {
-    fetch(`${api.base}weather?q=${query}&units=metric&APPID=${api.key}`)
+    fetch(`/api/weather?q=${encodeURIComponent(query)}`)
       .then((weather) => {
         return weather.json();
       })
