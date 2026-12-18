@@ -104,3 +104,22 @@ main {
     font-weight: 500;
     text-shadow: 0 3px rgba(0, 0, 0, 0.4);
 }
+}
+}
+}
+/* ===== Modern design refresh ===== */
+*{box-sizing:border-box}
+body{background:linear-gradient(160deg,#0ea5e9 0%,#6366f1 55%,#312e81 100%)!important;min-height:100vh;font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif!important;color:#fff;-webkit-font-smoothing:antialiased}
+.app-wrap{min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:2rem 1rem}
+header{width:min(560px,100%)}
+.search-box{width:100%!important;border-radius:999px!important;border:1px solid rgba(255,255,255,.45)!important;background:rgba(255,255,255,.92)!important;color:#0f172a!important;padding:1rem 1.4rem!important;font-size:1.05rem!important;box-shadow:0 18px 40px rgba(15,23,42,.25);outline:none;transition:box-shadow .2s ease,transform .2s ease}
+.search-box:focus{box-shadow:0 0 0 4px rgba(255,255,255,.35),0 18px 40px rgba(15,23,42,.25);transform:translateY(-1px)}
+main{margin-top:2rem;width:min(560px,100%);background:rgba(255,255,255,.16)!important;border:1px solid rgba(255,255,255,.35);border-radius:28px;padding:2.2rem 1.6rem;backdrop-filter:blur(18px);box-shadow:0 28px 60px rgba(15,23,42,.3);text-align:center}
+.location .city{font-size:2.2rem!important;font-weight:800;letter-spacing:-.03em;color:#fff!important}
+.location .date{color:rgba(255,255,255,.85)!important;font-size:1rem!important;margin-top:.35rem}
+.current .temp{font-size:6rem!important;font-weight:800!important;letter-spacing:-.05em;color:#fff!important;text-shadow:0 12px 32px rgba(15,23,42,.35)!important;margin:1.2rem 0 .4rem!important}
+.current .weather{font-style:normal!important;font-weight:700;color:#e0f2fe!important}
+.current .hi-low{color:rgba(255,255,255,.9)!important;font-size:1.1rem!important}
+::selection{background:#fff;color:#4f46e5}
+@media(max-width:600px){.app-wrap{padding:1.2rem .8rem}main{padding:1.6rem 1rem;border-radius:22px}.current .temp{font-size:4.4rem!important}.location .city{font-size:1.8rem!important}}
+@media(prefers-reduced-motion:reduce){*{transition-duration:.01ms!important}}
