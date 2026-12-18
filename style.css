@@ -123,3 +123,10 @@ main{margin-top:2rem;width:min(560px,100%);background:rgba(255,255,255,.16)!impo
 ::selection{background:#fff;color:#4f46e5}
 @media(max-width:600px){.app-wrap{padding:1.2rem .8rem}main{padding:1.6rem 1rem;border-radius:22px}.current .temp{font-size:4.4rem!important}.location .city{font-size:1.8rem!important}}
 @media(prefers-reduced-motion:reduce){*{transition-duration:.01ms!important}}
+
+.app-wrap{background:transparent!important;background-image:none!important;width:min(680px,100%)!important;margin:0 auto!important}
+.search-box::placeholder{color:#64748b!important}
+body{overflow-x:hidden}
+
+
+
